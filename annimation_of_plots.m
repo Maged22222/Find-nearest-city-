@@ -1,5 +1,5 @@
 % Define the number of cities
-n = 10; % For example, 10 cities
+n = 10; 
 
 % Generate random 3D coordinates for the cities
 cities = rand(n, 3);
@@ -22,6 +22,9 @@ view(3);
 
 % Plot the cities
 plot3(cities(:,1), cities(:,2), cities(:,3), 'o');
+
+% Mark the first point in black
+plot3(cities(tour(1), 1), cities(tour(1), 2), cities(tour(1), 3), 'ko', 'MarkerFaceColor', 'k', 'MarkerSize', 8);
 
 % Initialize the distance traveled
 distance_traveled = 0;
@@ -52,6 +55,9 @@ for i = 2:n
    tour = [tour, next_city];
    distance_traveled = distance_traveled + distance_to_next_city;
 end
+
+% Mark the last point in red
+plot3(cities(tour(end), 1), cities(tour(end), 2), cities(tour(end), 3), 'ro', 'MarkerFaceColor', 'r', 'MarkerSize', 8);
 
 % Complete the tour by returning to the starting city
 plot3(cities([tour(end), tour(1)], 1), cities([tour(end), tour(1)], 2), cities([tour(end), tour(1)], 3), "-");
