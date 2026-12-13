@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 3D Nearest-Neighbor TSP Visualizer
 
 ## Core Idea
@@ -32,3 +33,6 @@ This MATLAB project solves and animates the 3D Traveling Salesperson Problem (TS
 3. **Configurable Parameters** (in `annimation_of_plots.m`):
    - `n`: Number of 3D cities to generate (default: `10`).
    - Segment animation duration: Time in seconds spent interpolating each edge (default: `1.5`).
+=======
+This code is used to animate selecting nearest city to each other without any algorithm. 
+>>>>>>> 97462a2f1e28f9484a9467a918a4e0d245b18a1d
